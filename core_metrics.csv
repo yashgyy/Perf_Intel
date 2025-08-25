@@ -1,0 +1,13 @@
+# started on Mon Aug 25 14:23:49 2025
+
+40604637,,L1-icache-load-misses,116974359253,36.34,,
+325896726732,,icache_64b.iftag_hit,116932942866,36.32,,
+42974327,,icache_64b.iftag_miss,116993670130,36.35,,
+397620417,,L1-dcache-load-misses,117156795271,36.40,0.08,of all L1-dcache accesses
+498962378512,,L1-dcache-loads,117324565696,36.46,,
+5639519,,l2_rqsts.miss,117419774135,36.49,,
+451481569,,l2_rqsts.references,117419444787,36.48,,
+345629,,LLC-load-misses,117355872816,36.47,41.54,of all LL-cache accesses
+831957,,LLC-loads,117271151227,36.44,,
+466110,,l2_rqsts.code_rd_miss,117193202808,36.41,,
+862683,,l2_rqsts.demand_data_rd_miss,117097152095,36.38,,
